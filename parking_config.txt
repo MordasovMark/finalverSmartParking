@@ -1,0 +1,11 @@
+scenario_name=rush_hour
+num_floors=3
+rows_per_floor=4
+cols_per_floor=6
+max_sim_time=480.0000
+avg_interarrival=1.5000
+avg_parking_duration=30.0000
+avg_search_time=3.0000
+vip_vehicle_ratio=0.2000
+disabled_vehicle_ratio=0.1000
+random_seed=42
