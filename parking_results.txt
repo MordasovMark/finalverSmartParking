@@ -1,0 +1,16 @@
+SMART PARKING SIMULATION RESULTS
+Scenario=quiet_night
+Floors=3
+Rows=4
+Cols=6
+SimTime=240.00
+Arrivals=25
+Departed=18
+Waited=0
+PctWaited=0.00
+AvgWait=0.00
+MaxWait=0.00
+AvgGarage=62.09
+MaxQueue=0
+PeakOccupied=13
+AvgUtilization=10.89
